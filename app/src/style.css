@@ -1,0 +1,129 @@
+
+
+.App {
+    width: 99%;
+    margin: 0 auto;
+}
+.warning {
+    color: red;
+}
+
+.main-links {
+    width: 95%;
+    margin: 1px;
+    border: 1px solid black
+}
+
+.main-links li {
+    display: inline;
+    margin-right: 5%;
+    font-size: 1.2em;
+}
+
+.header {
+    text-align:center;
+}
+
+.titleSection {
+    text-align: center;
+}
+
+section {
+    margin: 10px;
+}
+
+.formBox {
+    margin-left: 25px;
+}
+
+.numberBox {
+    width: 40px;
+}
+
+.output {
+    float: right;
+}
+
+li{
+    display: inline;
+    margin-right: 10px;
+}
+
+th {
+    width: 70px;
+    height: 20px;
+    border: 1px solid black;
+}
+
+tr {
+    width: 70px;
+    border: 1px solid black;
+}
+
+td {
+    width: 70px;
+    height: 20px;   
+}
+
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}   /* credit: https://www.w3schools.com/howto/howto_css_table_zebra.asp */
+
+thead {
+    width: 100%;
+    height:70px;
+    border: 1px solid black;
+}
+
+.tableContainer {
+    border-collapse: collapse;
+    width: 50%;
+    height: 120px;
+    margin: 1%;
+    float: center;
+    overflow-y: auto;
+    overflow-x: scroll;
+    border: 1px solid black;
+}
+
+table{
+    text-align: center;
+    width: 100%;
+    height: auto;
+    overflow-y: auto;
+    overflow-x: scroll;   
+}
+
+
+/* NEW CSS ADDED FOR KINEMATIC-VITE PROJ */
+.renderIDname{
+    text-align: center;
+}
+/*
+this defines the structure of inner HTML elements 
+nested inside <div className = "datagrid">
+*/
+.dataGrid {
+      display: grid;
+      /*border: 1px solid black;*/
+      grid-template-columns: auto 1fr; /* First column for labels, second for inputs */
+      gap: 10px; /* Adds space between grid items */
+      align-items: right; /* Vertically centers items within their grid cells */
+    }
+
+/*
+These are for HTML elements nested within an
+    outer container with a className = "formGrid"
+*/
+.dataGrid label {
+    text-align: right;
+    align-items: right; 
+    width: 80px;
+    margin-right: 10px;
+    }
+.dataGrid input {
+    text-align: right;
+    width: 50px;
+    margin-right: 10px;
+    }

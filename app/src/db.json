@@ -1,0 +1,42 @@
+{
+  "mydata": [
+    {
+        "id": "0",
+        "length": "16",
+        "phi": "45",
+        "theta": "0"
+    }, 
+    {
+        "id": "1",
+        "length": "19",
+        "phi": "45",
+        "theta": "0"
+    },
+    {
+        "id": "2",
+        "length": "12",
+        "phi": "45",
+        "theta": "0"
+    }
+  ], 
+  "rotationMatrices" : [
+    {
+        "id": "xRotation",
+        "row1": "cos(θ), -sin(θ), 0",
+        "row2": "sin(θ), cos(θ), 0",
+        "row3": "0, 0, 1"
+      },
+      {
+        "id": "yRotation",
+        "row1": "cos(θ), 0, sin(θ)",
+        "row2": "0, 1, 0",
+        "row3": "-sin(θ), 0, cos(θ)"
+      },
+      {
+        "id": "zRotation",
+        "row1": "1, 0, 0",
+        "row2": "0, cos(θ), -sin(θ)",
+        "row3": "0, sin(θ), cos(θ)"
+      }
+  ]
+}
